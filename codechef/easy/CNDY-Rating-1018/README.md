@@ -73,9 +73,9 @@ Since a valid assignment exists, the answer is "Yes".
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0.00 s  
+**Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-26T15:22:47.192Z  
+**Submitted:** 2026-12-26T15:26:21.412Z  
 
 ```cpp
 #include <bits/stdc++.h>
